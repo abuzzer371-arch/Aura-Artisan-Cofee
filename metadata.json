@@ -1,0 +1,6 @@
+{
+  "name": "Aura Artisan Coffee",
+  "description": "Minimalist e-commerce landing page for a premium organic coffee brand, featuring warm earthy tones, bestseller showcase, interactive cart, flavor profiles, reviews, and newsletter subscription.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
